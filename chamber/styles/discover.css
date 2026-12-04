@@ -192,10 +192,6 @@
   outline-offset: 3px;
 }
 
-.photo-attributions {
-  margin-top: 1.25rem;
-}
-
 @media (max-width: 40rem) {
   .attraction-grid {
     grid-template-columns: minmax(0, 1fr);
