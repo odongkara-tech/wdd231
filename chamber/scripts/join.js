@@ -6,6 +6,13 @@ if (timestampField instanceof HTMLInputElement) {
 const currentYear = document.querySelector("#current-year");
 if (currentYear) currentYear.textContent = String(new Date().getFullYear());
 
+const lastModified = document.querySelector("#last-modified");
+if (lastModified) {
+  const modifiedDate = new Date(document.lastModified);
+  lastModified.dateTime = modifiedDate.toISOString();
+  lastModified.textContent = modifiedDate.toLocaleString();
+}
+
 document.querySelectorAll("[data-dialog]").forEach((link) => {
   link.addEventListener("click", (event) => {
     const dialog = document.getElementById(link.dataset.dialog);

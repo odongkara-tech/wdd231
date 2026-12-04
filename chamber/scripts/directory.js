@@ -139,8 +139,7 @@ const loadMembers = async () => {
     members = data;
     memberList.setAttribute("aria-busy", "false");
     renderMembers();
-  } catch (error) {
-    console.error("Unable to load the member directory.", error);
+  } catch {
     memberList.setAttribute("aria-busy", "false");
     resultCount.textContent = "The member directory could not be loaded.";
     const errorMessage = document.createElement("p");

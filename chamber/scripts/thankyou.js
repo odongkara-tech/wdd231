@@ -3,6 +3,13 @@ const params = new URLSearchParams(window.location.search);
 const currentYear = document.querySelector("#current-year");
 if (currentYear) currentYear.textContent = String(new Date().getFullYear());
 
+const lastModified = document.querySelector("#last-modified");
+if (lastModified) {
+  const modifiedDate = new Date(document.lastModified);
+  lastModified.dateTime = modifiedDate.toISOString();
+  lastModified.textContent = modifiedDate.toLocaleString();
+}
+
 const requiredFields = [
   ["First name", "first-name"],
   ["Last name", "last-name"],

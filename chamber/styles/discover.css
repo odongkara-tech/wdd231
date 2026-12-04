@@ -1,0 +1,314 @@
+.discover-content {
+  width: min(100% - 2rem, 72rem);
+  margin-inline: auto;
+}
+
+.discover-hero {
+  min-height: 23rem;
+}
+
+.discover-hero .hero-content {
+  max-width: 46rem;
+}
+
+.discover-hero .intro-copy {
+  max-width: 42rem;
+}
+
+.discover-hero .hero-art {
+  display: none;
+}
+
+.discover-facts-section,
+.attractions-section {
+  padding-block: 2rem;
+}
+
+.discover-facts {
+  display: grid;
+  gap: 0.85rem;
+  margin: 1.25rem 0 0;
+}
+
+.discover-facts > div {
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.7rem;
+  background: var(--color-surface);
+}
+
+.discover-facts dt {
+  color: var(--color-muted-text);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.discover-facts dd {
+  margin: 0.2rem 0 0;
+  color: var(--color-primary-dark);
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(1.25rem, 3vw, 1.8rem);
+  font-weight: 700;
+}
+
+.discover-facts dd span {
+  display: block;
+  margin-top: 0.25rem;
+  color: var(--color-muted-text);
+  font-family: "Inter", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.discover-source {
+  margin: 0.9rem 0 0;
+  color: var(--color-muted-text);
+  font-size: 0.82rem;
+}
+
+.visit-message {
+  margin: 1.25rem 0;
+  padding: 1rem 1.15rem;
+  border-left: 0.3rem solid var(--color-accent);
+  border-radius: 0.4rem;
+  background: var(--color-surface);
+  color: var(--color-primary-dark);
+  font-weight: 700;
+}
+
+.attraction-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-areas:
+    "national-mosque national-mosque"
+    "kasubi-tombs bahai-temple"
+    "uganda-museum uganda-museum"
+    "nakasero-market independence-monument"
+    "kabakas-palace national-theatre";
+  gap: 1rem;
+}
+
+.attraction-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.8rem;
+  background: var(--color-surface);
+  box-shadow: 0 0.5rem 1.5rem rgb(20 40 75 / 6%);
+}
+
+.attraction-card[data-area="national-mosque"] {
+  grid-area: national-mosque;
+}
+
+.attraction-card[data-area="kasubi-tombs"] {
+  grid-area: kasubi-tombs;
+}
+
+.attraction-card[data-area="bahai-temple"] {
+  grid-area: bahai-temple;
+}
+
+.attraction-card[data-area="uganda-museum"] {
+  grid-area: uganda-museum;
+}
+
+.attraction-card[data-area="nakasero-market"] {
+  grid-area: nakasero-market;
+}
+
+.attraction-card[data-area="independence-monument"] {
+  grid-area: independence-monument;
+}
+
+.attraction-card[data-area="kabakas-palace"] {
+  grid-area: kabakas-palace;
+}
+
+.attraction-card[data-area="national-theatre"] {
+  grid-area: national-theatre;
+}
+
+.attraction-card h2 {
+  margin: 0 0 0.85rem;
+  color: var(--color-primary-dark);
+  font-size: 1.2rem;
+}
+
+.attraction-card figure {
+  width: 100%;
+  margin: 0 0 0.8rem;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  background: var(--color-surface-muted);
+}
+
+.attraction-card figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  transition: filter 180ms ease, transform 180ms ease;
+}
+
+.attraction-card address {
+  margin-bottom: 0.55rem;
+  color: var(--color-muted-text);
+  font-size: 0.88rem;
+  font-style: normal;
+  font-weight: 600;
+}
+
+.attraction-card p {
+  margin: 0 0 1rem;
+}
+
+.attraction-learn-more {
+  align-self: flex-start;
+  min-height: 2.7rem;
+  margin-top: auto;
+  padding: 0.6rem 1rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--color-primary-dark);
+  color: var(--color-surface);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.attraction-learn-more:hover {
+  background: var(--color-primary-hover);
+}
+
+.attraction-learn-more:focus-visible,
+.attraction-dialog a:focus-visible,
+.attraction-dialog button:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+.photo-attributions {
+  margin-top: 1.25rem;
+}
+
+@media (max-width: 40rem) {
+  .attraction-grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "national-mosque"
+      "kasubi-tombs"
+      "bahai-temple"
+      "uganda-museum"
+      "nakasero-market"
+      "independence-monument"
+      "kabakas-palace"
+      "national-theatre";
+  }
+}
+
+.attraction-dialog {
+  position: relative;
+  width: min(100% - 2rem, 38rem);
+  max-height: min(85vh, 42rem);
+  padding: clamp(1.25rem, 4vw, 2rem);
+  border: 1px solid var(--color-border);
+  border-radius: 0.9rem;
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.attraction-dialog::backdrop {
+  background: rgb(15 27 47 / 68%);
+}
+
+.attraction-dialog h2 {
+  margin: 0 2.5rem 0.75rem 0;
+  color: var(--color-primary-dark);
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.attraction-dialog address {
+  margin-block: 0.75rem;
+  color: var(--color-muted-text);
+  font-style: normal;
+}
+
+.attraction-dialog form {
+  position: absolute;
+  top: 0.85rem;
+  right: 0.85rem;
+}
+
+.attraction-dialog button {
+  min-height: 2.6rem;
+  padding: 0.55rem 0.85rem;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background: var(--color-page);
+  color: var(--color-primary-dark);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.attraction-dialog a {
+  display: inline-block;
+  margin-top: 0.35rem;
+  color: var(--color-primary-dark);
+  font-weight: 700;
+}
+
+@media (min-width: 40.0625rem) and (max-width: 64rem) {
+  .discover-facts {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .attraction-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-areas:
+      "national-mosque national-mosque kasubi-tombs"
+      "bahai-temple uganda-museum uganda-museum"
+      "nakasero-market nakasero-market kabakas-palace"
+      "national-theatre independence-monument independence-monument";
+  }
+}
+
+@media (min-width: 64.0625rem) {
+  .discover-hero {
+    grid-template-columns: minmax(0, 1.2fr) minmax(15rem, 0.8fr);
+  }
+
+  .discover-hero .hero-art {
+    display: block;
+  }
+
+  .discover-facts {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .attraction-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-areas:
+      "national-mosque national-mosque kasubi-tombs bahai-temple"
+      "uganda-museum nakasero-market nakasero-market kabakas-palace"
+      "uganda-museum national-theatre independence-monument independence-monument";
+  }
+}
+
+@media (hover: hover) and (min-width: 40.0625rem) {
+  .attraction-card:hover figure img {
+    filter: saturate(1.12) contrast(1.04);
+    transform: scale(1.04);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .attraction-card figure img {
+    transition: none;
+  }
+}

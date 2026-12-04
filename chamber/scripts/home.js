@@ -88,8 +88,7 @@ async function loadKampalaWeather() {
     updatedOutput.textContent = `Updated ${current.time.slice(11, 16)} EAT`;
 
     renderForecast(data);
-  } catch (error) {
-    console.error("Unable to load Kampala weather from Open-Meteo.", error);
+  } catch {
     temperatureOutput.textContent = "Unavailable";
     descriptionOutput.textContent = "Current weather could not be loaded.";
     humidityOutput.textContent = "—";
@@ -199,8 +198,7 @@ async function loadMemberSpotlights() {
       ...eligibleMembers.slice(0, spotlightCount).map(createSpotlight),
     );
     spotlightsOutput.setAttribute("aria-busy", "false");
-  } catch (error) {
-    console.error("Unable to load member spotlights.", error);
+  } catch {
     const message = document.createElement("p");
     message.className = "spotlights-message";
     message.setAttribute("role", "alert");

@@ -5,448 +5,214 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta
       name="description"
-      content="Planning document scaffold for an individual website project."
+      content="Welcome to the Kampala Chamber of Commerce. Connect with local businesses, discover opportunities, and grow together."
     >
     <meta name="author" content="Ronald Odongkara">
     <meta name="theme-color" content="#14284b">
-    <title>Individual Project Site Plan</title>
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_UG">
+    <meta property="og:site_name" content="Kampala Chamber of Commerce">
+    <meta property="og:title" content="Kampala Chamber of Commerce | Home">
+    <meta
+      property="og:description"
+      content="Connect with local businesses, find upcoming chamber events, and explore opportunities in Kampala."
+    >
+    <meta property="og:image" content="https://odongkara-tech.github.io/wdd231/chamber/images/chamber-social.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:alt" content="Kampala Chamber of Commerce — Local roots, big possibilities">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:url" content="https://odongkara-tech.github.io/wdd231/chamber/index.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://odongkara-tech.github.io/wdd231/chamber/index.html">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="images/favicon.svg">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <link rel="stylesheet" href="styles/home.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
-      rel="stylesheet"
-    >
-    <style>
-      :root {
-        color-scheme: light;
-        --color-page: #f7f5f0;
-        --color-text: #26334b;
-        --color-primary: #14284b;
-        --color-accent: #f2b544;
-        --color-surface: #fff;
-        --color-border: #dedbd2;
-        --font-body: "Inter", sans-serif;
-        --font-heading: "Space Grotesk", sans-serif;
-        font-family: var(--font-body);
-        line-height: 1.65;
-        color: var(--color-text);
-        background: var(--color-page);
-      }
-
-      * {
-        box-sizing: border-box;
-      }
-
-      body {
-        min-width: 20rem;
-        margin: 0;
-      }
-
-      .skip-link {
-        position: absolute;
-        top: 0.5rem;
-        left: 0.5rem;
-        z-index: 1;
-        padding: 0.65rem 1rem;
-        transform: translateY(-160%);
-        border-radius: 0.25rem;
-        background: var(--color-surface);
-        color: var(--color-primary);
-        font-weight: 700;
-      }
-
-      .skip-link:focus {
-        transform: translateY(0);
-      }
-
-      .site-header {
-        padding: 2rem 1rem;
-        background: var(--color-primary);
-        color: var(--color-surface);
-      }
-
-      .header-content,
-      main,
-      .site-footer {
-        width: min(100% - 2rem, 54rem);
-        margin-inline: auto;
-      }
-
-      .eyebrow {
-        margin: 0 0 0.4rem;
-        color: var(--color-accent);
-        font-size: 0.8rem;
-        font-weight: 800;
-        letter-spacing: 0.1em;
-        text-transform: uppercase;
-      }
-
-      h1,
-      h2,
-      h3 {
-        color: var(--color-primary);
-        font-family: var(--font-heading);
-        line-height: 1.2;
-      }
-
-      h1 {
-        margin: 0;
-        color: var(--color-surface);
-        font-size: clamp(2rem, 7vw, 3.25rem);
-      }
-
-      .header-description {
-        max-width: 42rem;
-        margin: 0.85rem 0 0;
-        color: var(--color-surface);
-      }
-
-      main {
-        padding-block: 1.5rem 3rem;
-      }
-
-      .plan-section {
-        margin-block: 1.25rem;
-        padding: clamp(1.15rem, 4vw, 1.75rem);
-        border: 1px solid var(--color-border);
-        border-top: 0.3rem solid var(--color-accent);
-        border-radius: 0.65rem;
-        background: var(--color-surface);
-      }
-
-      .plan-section h2 {
-        margin: 0 0 0.65rem;
-        font-size: 1.45rem;
-      }
-
-      .plan-section h3 {
-        margin-bottom: 0.35rem;
-        font-size: 1.05rem;
-      }
-
-      .plan-section p {
-        margin-block: 0.5rem;
-      }
-
-      .color-palette {
-        display: grid;
-        gap: 0.85rem;
-        margin: 1rem 0 0;
-      }
-
-      .color-entry {
-        display: grid;
-        grid-template-columns: 2.5rem minmax(0, 1fr);
-        align-items: start;
-        gap: 0.25rem 0.8rem;
-      }
-
-      .color-swatch {
-        grid-row: span 2;
-        width: 2.5rem;
-        aspect-ratio: 1;
-        border: 1px solid var(--color-border);
-        border-radius: 0.3rem;
-        background: var(--swatch-color);
-      }
-
-      .color-entry dt {
-        font-weight: 800;
-      }
-
-      .color-entry dd {
-        margin: 0;
-      }
-
-      .color-entry code {
-        color: var(--color-primary);
-        font-family: var(--font-body);
-        font-weight: 700;
-      }
-
-      .font-list {
-        display: grid;
-        gap: 1rem;
-        margin: 1rem 0 0;
-      }
-
-      .font-entry {
-        padding: 1rem;
-        border: 1px solid var(--color-border);
-        border-radius: 0.4rem;
-        background: var(--color-page);
-      }
-
-      .font-entry dt {
-        color: var(--color-primary);
-        font-weight: 800;
-      }
-
-      .font-entry dd {
-        margin: 0.25rem 0 0;
-      }
-
-      .font-sample {
-        margin: 0.6rem 0 0;
-        color: var(--color-primary);
-        font-size: 1.3rem;
-        font-weight: 700;
-      }
-
-      .font-sample.heading-sample {
-        font-family: var(--font-heading);
-      }
-
-      .font-sample.body-sample {
-        font-family: var(--font-body);
-      }
-
-      .student-prompt {
-        padding: 0.85rem 1rem;
-        border-left: 0.25rem solid var(--color-accent);
-        background: var(--color-page);
-      }
-
-      .answer-space {
-        min-height: 4.5rem;
-        margin-top: 0.8rem;
-        border-bottom: 1px solid var(--color-border);
-      }
-
-      .answer-space.short {
-        min-height: 2.5rem;
-      }
-
-      .wireframe-instructions {
-        max-width: 46rem;
-      }
-
-      .wireframe-upload {
-        display: block;
-        margin-top: 0.85rem;
-        color: var(--color-primary);
-        font-weight: 700;
-      }
-
-      .site-footer {
-        padding-block: 0 2rem;
-        color: var(--color-text);
-        font-size: 0.9rem;
-      }
-
-      a {
-        color: var(--color-primary);
-        text-decoration-thickness: 0.08em;
-        text-underline-offset: 0.18em;
-      }
-
-      a:focus-visible {
-        outline: 3px solid var(--color-primary);
-        outline-offset: 3px;
-      }
-
-      @media (min-width: 40rem) {
-        .site-header {
-          padding-block: 3rem;
-        }
-
-        main {
-          padding-block: 2rem 4rem;
-        }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <script src="scripts/chamber-navigation.js" defer></script>
+    <script src="scripts/home.js?v=6312fde" defer></script>
+    <title>Home | Kampala Chamber of Commerce</title>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
-    <header class="site-header">
-      <div class="header-content">
-        <p class="eyebrow">Individual project</p>
-        <h1>Website Site Plan</h1>
-        <p class="header-description">
-          Use this document to plan your website. Replace each prompt with your own project-specific
-          writing, then add your own hand-drawn wireframe images.
-        </p>
-      </div>
+    <header class="site-header" id="top">
+      <a class="site-brand" href="index.html" aria-label="Kampala Chamber of Commerce home">
+        <img class="brand-mark" src="images/chamber-emblem.svg" alt="">
+        <span class="brand-copy">
+          <span class="brand-name">Kampala</span>
+          <span class="brand-subtitle">Chamber of Commerce</span>
+        </span>
+      </a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        <span class="menu-icon" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="index.html#events-heading">Events</a>
+        <a href="directory.html">Directory</a>
+        <a href="discover.html">Discover</a>
+        <a class="nav-cta" href="join.html">Join</a>
+      </nav>
     </header>
 
     <main id="main-content">
-      <section class="plan-section" aria-labelledby="site-name-heading">
-        <h2 id="site-name-heading">Site Name</h2>
-        <p class="student-prompt">
-          Choose a valid name relevant to your project. This is the site's primary identifier, so
-          consider how it supports the site's branding and recognition. Explain briefly why you
-          selected it. You may also include a representative domain; domain availability is
-          optional.
-        </p>
-        <h3>Selected site name</h3>
-        <div class="answer-space short" aria-hidden="true"></div>
-        <h3>Why this name fits the project</h3>
-        <div class="answer-space" aria-hidden="true"></div>
-        <h3>Optional representative domain</h3>
-        <div class="answer-space short" aria-hidden="true"></div>
+      <section class="page-intro home-hero" aria-labelledby="page-title">
+        <div class="hero-content">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Kampala’s business community</p>
+          <h1 id="page-title">Kampala grows<br> <span>when business connects.</span></h1>
+          <p class="intro-copy">
+            The Kampala Chamber of Commerce brings local businesses together to
+            build connections, share opportunities, and strengthen our community.
+          </p>
+          <div class="hero-actions">
+            <a class="text-link" href="join.html">Join the Chamber <span aria-hidden="true">↗</span></a>
+            <a class="hero-secondary-link" href="directory.html">Explore member businesses</a>
+          </div>
+        </div>
+        <figure class="hero-art home-hero-art">
+          <img
+            class="home-hero-image"
+            src="images/chamber-social.jpg"
+            alt="Kampala Chamber of Commerce: good people, great business, and local roots with big possibilities"
+            width="1200"
+            height="630"
+            fetchpriority="high"
+          >
+        </figure>
       </section>
 
-      <section class="plan-section" aria-labelledby="site-purpose-heading">
-        <h2 id="site-purpose-heading">Site Purpose</h2>
-        <p class="student-prompt">
-          Explain the scope of your website. Describe the services it will provide, the information
-          it will contain, who it is for, and what visitors should be able to do. Keep the
-          description specific to your project.
-        </p>
-        <h3>Website purpose and scope</h3>
-        <div class="answer-space" aria-hidden="true"></div>
-      </section>
+      <div class="home-content">
+        <div class="home-overview">
+          <section class="home-panel events-panel" aria-labelledby="events-heading">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Meet, learn, grow</p>
+                <h2 id="events-heading">Upcoming events</h2>
+              </div>
+              <span class="panel-icon" aria-hidden="true">✳</span>
+            </div>
+            <p class="sample-note">Sample listings — check back for confirmed dates.</p>
+            <ol class="event-list">
+              <li class="event-item">
+                <time class="event-date" datetime="2026-12-10"><span>10</span> Dec</time>
+                <div>
+                  <h3>Business Connections Breakfast</h3>
+                  <p>Meet local entrepreneurs and make new connections.</p>
+                  <span class="event-meta">9:00 AM · Kampala</span>
+                </div>
+              </li>
+              <li class="event-item">
+                <time class="event-date" datetime="2026-12-17"><span>17</span> Dec</time>
+                <div>
+                  <h3>Growing Your Small Business</h3>
+                  <p>A practical session for Kampala’s small business community.</p>
+                  <span class="event-meta">10:00 AM · Kampala</span>
+                </div>
+              </li>
+              <li class="event-item">
+                <time class="event-date" datetime="2027-01-07"><span>07</span> Jan</time>
+                <div>
+                  <h3>Local Trade &amp; Partnerships Forum</h3>
+                  <p>Explore opportunities to work and grow together.</p>
+                  <span class="event-meta">2:00 PM · Kampala</span>
+                </div>
+              </li>
+            </ol>
+          </section>
 
-      <section class="plan-section" aria-labelledby="scenarios-heading">
-        <h2 id="scenarios-heading">Scenarios</h2>
-        <p class="student-prompt">
-          Write at least two questions that a visitor representing your target audience might ask.
-          Think about the information or services visitors will look for; your questions should help
-          determine what content the site needs to provide. Make them specific to your project.
-        </p>
-        <h3>Target-audience visitor question 1</h3>
-        <div class="answer-space short" aria-hidden="true"></div>
-        <h3>Target-audience visitor question 2</h3>
-        <div class="answer-space short" aria-hidden="true"></div>
-      </section>
+          <section class="home-panel weather-panel" aria-labelledby="weather-heading">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Kampala, Uganda</p>
+                <h2 id="weather-heading">Local weather</h2>
+              </div>
+              <span class="panel-icon weather-icon" aria-hidden="true">☀</span>
+            </div>
+            <p class="weather-temperature" id="weather-temperature" aria-live="polite">Loading…</p>
+            <p class="weather-description" id="weather-description">Fetching current conditions</p>
+            <dl class="weather-details">
+              <div>
+                <dt>Humidity</dt>
+                <dd id="weather-humidity">—</dd>
+              </div>
+              <div>
+                <dt>Wind</dt>
+                <dd id="weather-wind">—</dd>
+              </div>
+            </dl>
+            <p class="weather-updated" id="weather-updated"></p>
+            <h3 class="forecast-heading">3-day temperature forecast</h3>
+            <ol class="weather-forecast" id="weather-forecast" aria-live="polite">
+              <li>Loading forecast…</li>
+            </ol>
+            <p class="weather-source">Weather data via Open-Meteo</p>
+          </section>
+        </div>
 
-      <section class="plan-section" aria-labelledby="colors-heading">
-        <h2 id="colors-heading">Color Scheme</h2>
-        <p class="student-prompt">
-          The embedded CSS in this HTML document applies the selected palette throughout the page.
-          The swatches below show each color, its hexadecimal value, and its intended use. Keep the
-          colors consistent across the site and this planning document; update the palette and
-          styling together if your selection changes.
-        </p>
-        <dl class="color-palette">
-          <div class="color-entry">
-            <span class="color-swatch" style="--swatch-color: var(--color-page)" aria-hidden="true"></span>
-            <dt>Warm off-white — <code>#f7f5f0</code></dt>
-            <dd>Page background and soft prompt backgrounds.</dd>
+        <section class="spotlights-section" aria-labelledby="spotlights-heading">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Meet our members</p>
+              <h2 id="spotlights-heading">Business spotlights</h2>
+            </div>
+            <a class="section-link" href="directory.html">View all members <span aria-hidden="true">↗</span></a>
           </div>
-          <div class="color-entry">
-            <span class="color-swatch" style="--swatch-color: var(--color-primary)" aria-hidden="true"></span>
-            <dt>Deep navy — <code>#14284b</code></dt>
-            <dd>Header background, section headings, and links.</dd>
+          <div class="spotlights-grid" id="spotlights-list" aria-live="polite" aria-busy="true">
+            <p class="spotlights-message">Loading member spotlights…</p>
           </div>
-          <div class="color-entry">
-            <span class="color-swatch" style="--swatch-color: var(--color-text)" aria-hidden="true"></span>
-            <dt>Slate — <code>#26334b</code></dt>
-            <dd>Paragraphs and other primary body text.</dd>
-          </div>
-          <div class="color-entry">
-            <span class="color-swatch" style="--swatch-color: var(--color-accent)" aria-hidden="true"></span>
-            <dt>Warm gold — <code>#f2b544</code></dt>
-            <dd>Small header label, section accents, and emphasis.</dd>
-          </div>
-          <div class="color-entry">
-            <span class="color-swatch" style="--swatch-color: var(--color-surface)" aria-hidden="true"></span>
-            <dt>White — <code>#ffffff</code></dt>
-            <dd>Section card backgrounds and text on the navy header.</dd>
-          </div>
-          <div class="color-entry">
-            <span class="color-swatch" style="--swatch-color: var(--color-border)" aria-hidden="true"></span>
-            <dt>Warm gray — <code>#dedbd2</code></dt>
-            <dd>Subtle borders around cards and answer areas.</dd>
-          </div>
-        </dl>
-      </section>
+        </section>
 
-      <section class="plan-section" aria-labelledby="typography-heading">
-        <h2 id="typography-heading">Typography</h2>
-        <p class="student-prompt">
-          The embedded CSS applies these two typefaces to this planning document. Each sample below
-          shows a selected font and where it is used. Other fonts may be used for special
-          circumstances while keeping these primary choices consistent.
-        </p>
-        <dl class="font-list">
-          <div class="font-entry">
-            <dt>Space Grotesk</dt>
-            <dd>Used for page and section headings to create a distinctive display style.</dd>
-            <dd class="font-sample heading-sample">A heading sample</dd>
+        <section class="membership-banner" aria-labelledby="join-heading">
+          <div>
+            <p class="eyebrow">Better business, together</p>
+            <h2 id="join-heading">Be part of Kampala’s business community.</h2>
+            <p>Join the Chamber to meet fellow businesses and discover opportunities to grow.</p>
           </div>
-          <div class="font-entry">
-            <dt>Inter</dt>
-            <dd>Used for paragraphs, labels, links, and other interface text for comfortable reading.</dd>
-            <dd class="font-sample body-sample">A body text sample</dd>
-          </div>
-        </dl>
-        <p>
-          Reference:
-          <a href="https://design.google/library/choosing-web-fonts-beginners-guide/">
-            Google Design: Choosing Web Fonts
-          </a>
-        </p>
-      </section>
-
-      <section class="plan-section" aria-labelledby="wireframe-heading">
-        <h2 id="wireframe-heading">Wireframe</h2>
-        <p class="student-prompt wireframe-instructions">
-          Create black-and-white sketches showing the structure, layout, and functionality of your
-          home page before choosing its colors, images, fonts, or detailed visual design. Include
-          both a small viewport and a large desktop or tablet viewport. Draw the wireframes
-          yourself; AI-generated HTML wireframes are not allowed for this assignment. Photograph
-          or scan your sketches and add them below with meaningful alternative text.
-        </p>
-        <h3>Small viewport sketch</h3>
-        <p>Add your own black-and-white small-viewport home-page sketch here.</p>
-        <h3>Large viewport sketch</h3>
-        <p>Add your own black-and-white large desktop/tablet home-page sketch here.</p>
-        <h3>Wireframe references</h3>
-        <ul>
-          <li>
-            <a href="https://byui-cse.github.io/wdd231-ww-course/images/coursehome-sm.webp">
-              Small viewport wireframe example
-            </a>
-          </li>
-          <li>
-            <a href="https://byui-cse.github.io/wdd231-ww-course/images/coursehome-lg.webp">
-              Large viewport wireframe example
-            </a>
-          </li>
-          <li><a href="https://youtu.be/T0vt3nLZKks">What is a Wireframe? (Evolve)</a></li>
-          <li>
-            <a href="https://byui-cse.github.io/wdd131-ww-course/week03/assignment-03.html">
-              Country/Place Page wireframe example
-            </a>
-          </li>
-        </ul>
-      </section>
-
-      <section class="plan-section" aria-labelledby="testing-heading">
-        <h2 id="testing-heading">Testing and Self-Evaluation</h2>
-        <p>
-          Evaluate the completed site-plan page with each of these tools and address any issues you
-          find:
-        </p>
-        <ul>
-          <li>
-            <strong>HTML validation:</strong>
-            Check the document for valid markup with the
-            <a href="https://validator.w3.org/">W3C Markup Validator</a>.
-          </li>
-          <li>
-            <strong>Accessibility:</strong>
-            Review accessibility issues with the
-            <a href="https://wave.webaim.org/">WAVE Web Accessibility Evaluation Tool</a>.
-          </li>
-          <li>
-            <strong>Best practices, SEO, and performance:</strong>
-            Evaluate the page with
-            <a href="https://pagespeed.web.dev/">Google PageSpeed Insights</a>
-            or Chrome DevTools Lighthouse.
-          </li>
-          <li>
-            <strong>Color contrast:</strong>
-            Check text and background color combinations with the
-            <a href="https://webaim.org/resources/contrastchecker/">WebAIM Contrast Checker</a>.
-          </li>
-        </ul>
-      </section>
+          <a class="button button-light" href="join.html">Learn about membership</a>
+        </section>
+      </div>
     </main>
 
     <footer class="site-footer">
-      <p>Complete the plan in your own words and add your own wireframe sketches before submission.</p>
+      <div class="footer-main">
+        <a class="site-brand footer-brand" href="index.html" aria-label="Kampala Chamber of Commerce home">
+          <img class="brand-mark" src="images/chamber-emblem.svg" alt="">
+          <span class="brand-copy">
+            <span class="brand-name">Kampala</span>
+            <span class="brand-subtitle">Chamber of Commerce</span>
+          </span>
+        </a>
+        <section class="footer-block" aria-labelledby="footer-contact-heading">
+          <h2 id="footer-contact-heading">Contact</h2>
+          <address>
+            Kampala, Uganda<br>
+            <a href="mailto:info@kampalachamber.example">info@kampalachamber.example</a><br>
+            <a href="tel:+256700000000">+256 700 000 000</a>
+          </address>
+        </section>
+        <section class="footer-block" aria-labelledby="footer-development-heading">
+          <h2 id="footer-development-heading">Development</h2>
+          <p class="footer-course">Ronald Odongkara<br>WDD 231 | Chamber of Commerce Project</p>
+          <p class="footer-updated">
+            Last modified:
+            <time id="last-modified" datetime="2026-11-18">2026-11-18</time>
+          </p>
+        </section>
+      </div>
+      <div class="footer-meta">
+        <p>&copy; <span id="current-year"></span> Kampala Chamber of Commerce</p>
+      </div>
     </footer>
   </body>
 </html>
