@@ -3,126 +3,100 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Site plan for Frames of Kampala, a documentary photography website.">
+  <meta name="description" content="Discover the people, places, and everyday stories of Kampala through documentary photography.">
   <meta name="author" content="Ronald Odongkara">
-  <title>Frames of Kampala - Website Site Plan</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Frames of Kampala | People, place, and everyday light">
+  <meta property="og:description" content="A visual journal celebrating Kampala through its people, places, culture, and everyday city life.">
+  <meta property="og:image" content="https://odongkara-tech.github.io/wdd231/finalproject/images/social-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://odongkara-tech.github.io/wdd231/finalproject/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles/site-plan.css">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/responsive.css">
+  <script type="module" src="scripts/site-navigation.js"></script>
+  <title>Frames of Kampala | People, place, and everyday light</title>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
-
   <header class="site-header">
-    <div class="header-inner">
-      <p class="eyebrow">WDD 231 individual project</p>
-      <h1>Frames of Kampala</h1>
-      <p>Website plan for a visual journal documenting people, places, and everyday stories across Uganda.</p>
-    </div>
+    <a class="brand" href="index.html" aria-label="Frames of Kampala home"><span class="brand-mark" aria-hidden="true">FK</span><span>Frames of Kampala</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-nav"><span class="menu-icon" aria-hidden="true"></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
   </header>
-
   <main id="main-content">
-    <section class="plan-section" aria-labelledby="site-name-heading">
-      <h2 id="site-name-heading">Site Name</h2>
-      <p><strong>Frames of Kampala.</strong> This name clearly identifies the main location and purpose of the photography portfolio while “Frames” emphasizes the visual storytelling approach. I chose it because it is memorable, concise, and relevant to both residents and visitors interested in Kampala.</p>
-      <p><strong>Representative domain:</strong> <code>framesofkampala.com</code></p>
+    <section class="hero">
+      <div class="container hero-copy">
+        <p class="eyebrow">A visual journal from Uganda</p>
+        <h1>Frames of Kampala</h1>
+        <p>My home, seen one moment at a time. Meet the people, places, and everyday rhythms that give Kampala its character.</p>
+        <p><a class="button" href="gallery.html">Explore the gallery</a> <a class="button secondary" href="contact.html">Share your story</a></p>
+      </div>
     </section>
 
-    <section class="plan-section" aria-labelledby="purpose-heading">
-      <h2 id="purpose-heading">Site Purpose</h2>
-      <p>The website will showcase documentary photographs of Kampala and other communities in Uganda. It will provide short stories about the people and places photographed, organize images into a searchable gallery, allow visitors to filter photographs by category, and offer a contact form for print, event, and collaboration inquiries.</p>
+    <section class="section container" aria-labelledby="welcome-heading">
+      <p class="eyebrow">A city in many frames</p>
+      <div class="section-heading">
+        <h2 id="welcome-heading">The beauty of the everyday</h2>
+      </div>
+      <p class="intro">Kampala is always moving, but every day holds a moment worth keeping: a familiar street, a market waking up, a conversation shared. This is a growing collection of photographs and stories from my home.</p>
     </section>
 
-    <section class="plan-section" aria-labelledby="scenarios-heading">
-      <h2 id="scenarios-heading">Scenarios</h2>
-      <ol>
-        <li>Which photographs show everyday life and local markets in Kampala, and what story accompanies each image?</li>
-        <li>How can a visitor contact the photographer to request permission to use a photograph or inquire about an available print?</li>
-      </ol>
+    <section class="section container" aria-labelledby="featured-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">From the collection</p>
+          <h2 id="featured-heading">A few Kampala frames</h2>
+        </div>
+        <a href="gallery.html">View all photographs</a>
+      </div>
+      <div class="story-grid">
+        <article class="story-card">
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Old_taxi_park_Kampala.jpg/960px-Old_taxi_park_Kampala.jpg" alt="Kampala's Old Taxi Park filled with taxis and pedestrians" width="800" height="450" loading="lazy">
+          <h3>Old Taxi Park</h3>
+          <p>A busy meeting point where journeys begin and the city finds its rhythm.</p>
+          <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Old_taxi_park_Kampala.jpg" target="_blank" rel="noopener noreferrer">Mutegekicliff</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p>
+          <a href="gallery.html">Explore the photo gallery</a>
+        </article>
+        <article class="story-card">
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Nakasero_market_built_in_1927_in_Kampala%2C_Uganda.jpg/960px-Nakasero_market_built_in_1927_in_Kampala%2C_Uganda.jpg" alt="Stalls and shoppers at Nakasero Market in Kampala" width="800" height="600" loading="lazy">
+          <h3>Nakasero Market</h3>
+          <p>Color, conversation, and commerce come together in one of Kampala’s historic markets.</p>
+          <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Nakasero_market_built_in_1927_in_Kampala,_Uganda.jpg" target="_blank" rel="noopener noreferrer">Jim Joel</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p>
+          <a href="gallery.html">Explore the photo gallery</a>
+        </article>
+        <article class="story-card">
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Kampala_Road%2C_Habitat%2C_Uganda.jpg/960px-Kampala_Road%2C_Habitat%2C_Uganda.jpg" alt="Buildings, vehicles, and pedestrians along Kampala Road" width="800" height="533" loading="lazy">
+          <h3>Kampala Road</h3>
+          <p>Everyday city life unfolds between the buildings, traffic, and people on the move.</p>
+          <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Kampala_Road,_Habitat,_Uganda.jpg" target="_blank" rel="noopener noreferrer">Chapelle musa</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p>
+          <a href="gallery.html">Explore the photo gallery</a>
+        </article>
+      </div>
     </section>
 
-    <section class="plan-section" aria-labelledby="colors-heading">
-      <h2 id="colors-heading">Color Schema</h2>
-      <p>The selected palette is used throughout this document and will remain consistent on the website.</p>
-      <dl class="color-list">
-        <div class="color-entry">
-          <span class="swatch ink" aria-hidden="true"></span>
-          <dt>Deep forest — <code>#17231f</code></dt>
-          <dd>Used for the header, footer, headings, and primary body text on light backgrounds.</dd>
-        </div>
-        <div class="color-entry">
-          <span class="swatch paper" aria-hidden="true"></span>
-          <dt>Warm paper — <code>#f7f4ed</code></dt>
-          <dd>Used for the page background and calm surrounding space.</dd>
-        </div>
-        <div class="color-entry">
-          <span class="swatch gold" aria-hidden="true"></span>
-          <dt>Warm gold — <code>#f4b942</code></dt>
-          <dd>Used for eyebrow labels, accent lines, buttons, and highlights.</dd>
-        </div>
-        <div class="color-entry">
-          <span class="swatch sage" aria-hidden="true"></span>
-          <dt>Soft sage — <code>#9db9a4</code></dt>
-          <dd>Used for subtle section dividers and secondary visual emphasis.</dd>
-        </div>
-      </dl>
-    </section>
-
-    <section class="plan-section" aria-labelledby="typography-heading">
-      <h2 id="typography-heading">Typography</h2>
-      <dl class="font-list">
-        <div class="font-entry">
-          <dt>Playfair Display</dt>
-          <dd>Used for the site name, page headings, and section headings. It creates an editorial, photography-journal feel.</dd>
-          <dd class="heading-sample">People, place, and everyday light.</dd>
-        </div>
-        <div class="font-entry">
-          <dt>DM Sans</dt>
-          <dd>Used for navigation, paragraphs, labels, buttons, and form text for clear readability.</dd>
-          <dd class="body-sample">Explore the stories and images that connect Kampala and Uganda.</dd>
-        </div>
-      </dl>
-    </section>
-
-    <section class="plan-section" aria-labelledby="wireframe-heading">
-      <h2 id="wireframe-heading">Wireframe</h2>
-      <p>The home page will use a simple, image-led layout with a clear introduction, content preview cards, and a link to the full gallery.</p>
-
-      <h3>Mobile Home Page</h3>
-      <figure class="wireframe-figure">
-        <figcaption>Small viewport: single-column layout</figcaption>
-        <div class="wireframe mobile-wireframe" role="img" aria-label="Wireframe of the mobile home page with header, menu, hero image and text, story cards, and footer">
-          <div class="wf-block wf-header"><span>Logo</span><span class="wf-menu">Menu</span></div>
-          <div class="wf-block wf-hero">Hero image + headline + button</div>
-          <div class="wf-block wf-intro">Introduction text</div>
-          <div class="wf-card">Story card 1</div>
-          <div class="wf-card">Story card 2</div>
-          <div class="wf-card">Story card 3</div>
-          <div class="wf-block wf-footer">Footer</div>
-        </div>
-      </figure>
-
-      <h3>Wider Home Page</h3>
-      <figure class="wireframe-figure">
-        <figcaption>Tablet or desktop viewport: expanded navigation and card grid</figcaption>
-        <div class="wireframe desktop-wireframe" role="img" aria-label="Wireframe of the desktop home page with horizontal navigation, large hero, three-column story cards, and footer">
-          <div class="wf-block wf-header"><span>Logo</span><span>Home&nbsp;&nbsp; Gallery&nbsp;&nbsp; Contact</span></div>
-          <div class="wf-block wf-hero">Large hero image + headline + button</div>
-          <div class="wf-block wf-intro">Introduction text</div>
-          <div class="wf-card-row">
-            <div class="wf-card">Story card 1</div>
-            <div class="wf-card">Story card 2</div>
-            <div class="wf-card">Story card 3</div>
-          </div>
-          <div class="wf-block wf-footer">Footer</div>
-        </div>
-      </figure>
+    <section class="section container" aria-labelledby="story-invitation-heading">
+      <div class="story-card">
+        <p class="eyebrow">Be part of the journal</p>
+        <h2 id="story-invitation-heading">Have a Kampala story to share?</h2>
+        <p>Tell me about a person, place, or moment in the city that deserves to be remembered. You can also get in touch about a photography project or print.</p>
+        <a class="button" href="contact.html">Get in touch</a>
+      </div>
     </section>
   </main>
-
   <footer class="site-footer">
-    <p>&copy; <span id="current-year">2026</span> Ronald Odongkara — Frames of Kampala</p>
+    <p>&copy; <span id="current-year"></span> Frames of Kampala</p>
+    <p><a href="gallery.html">Gallery</a> · <a href="contact.html">Contact</a> · <a href="attributions.html">Attributions</a> · <a href="site-plan.html">Site plan</a></p>
+    <p>WDD 231 final project</p>
   </footer>
 </body>
 </html>

@@ -7,9 +7,11 @@ const dialogMeta = document.querySelector("#dialog-meta");
 const dialogDescription = document.querySelector("#dialog-description");
 const dialogCredit = document.querySelector("#dialog-credit");
 const closeDialog = document.querySelector("#dialog-close");
+const searchInput = document.querySelector("#gallery-search");
 
 let photographs = [];
 let activeCategory = "all";
+let searchQuery = "";
 const favoritesKey = "frames-of-kampala-favorites";
 
 function getFavorites() {
@@ -117,12 +119,17 @@ function renderGallery() {
   const favoritesOnly = activeCategory === "favorites";
   const favorites = getFavorites();
   const visible = photographs.filter((photo) => {
-    if (favoritesOnly) return favorites.includes(photo.id);
-    return activeCategory === "all" || photo.category === activeCategory;
+    const matchesCategory = favoritesOnly
+      ? favorites.includes(photo.id)
+      : activeCategory === "all" || photo.category === activeCategory;
+    const searchableText = `${photo.title} ${photo.location} ${photo.category} ${photo.year} ${photo.description}`.toLowerCase();
+    return matchesCategory && searchableText.includes(searchQuery);
   });
 
   grid.replaceChildren(...visible.map(createPhotoCard));
-  status.textContent = `${visible.length} photograph${visible.length === 1 ? "" : "s"} shown`;
+  status.textContent = visible.length
+    ? `${visible.length} photograph${visible.length === 1 ? "" : "s"} shown`
+    : "No photographs match your search and filters.";
 }
 
 async function loadGallery() {
@@ -148,6 +155,11 @@ document.querySelectorAll(".filter-button").forEach((button) => {
     activeCategory = button.dataset.category;
     renderGallery();
   });
+});
+
+searchInput.addEventListener("input", () => {
+  searchQuery = searchInput.value.trim().toLowerCase();
+  renderGallery();
 });
 
 closeDialog.addEventListener("click", () => dialog.close());

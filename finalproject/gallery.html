@@ -38,7 +38,10 @@
     <section class="section container" aria-labelledby="gallery-heading">
       <p class="eyebrow">Selected work</p>
       <h1 class="page-heading" id="gallery-heading">Photo gallery</h1>
-      <p class="intro">Browse 18 documentary photographs. Open a frame for details or save favorites on this device.</p>
+      <p class="intro">Search or filter the collection. Open a frame for details or save favorites on this device.</p>
+      <label class="gallery-search" for="gallery-search">Search photographs
+        <input id="gallery-search" type="search" autocomplete="off" aria-controls="gallery-grid" aria-describedby="gallery-status" placeholder="Try a place, subject, or category">
+      </label>
       <div class="gallery-toolbar" role="group" aria-label="Filter photographs">
         <button class="filter-button" type="button" data-category="all" aria-pressed="true">All</button>
         <button class="filter-button" type="button" data-category="portrait" aria-pressed="false">Portrait</button>
