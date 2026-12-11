@@ -20,6 +20,7 @@
   <link rel="stylesheet" href="styles/base.css">
   <link rel="stylesheet" href="styles/responsive.css">
   <script type="module" src="scripts/site-navigation.js"></script>
+  <script type="module" src="scripts/home.js"></script>
   <title>Frames of Kampala | People, place, and everyday light</title>
 </head>
 <body>
@@ -59,29 +60,8 @@
         </div>
         <a href="gallery.html">View all photographs</a>
       </div>
-      <div class="story-grid">
-        <article class="story-card">
-          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Old_taxi_park_Kampala.jpg/960px-Old_taxi_park_Kampala.jpg" alt="Kampala's Old Taxi Park filled with taxis and pedestrians" width="800" height="450" loading="lazy">
-          <h3>Old Taxi Park</h3>
-          <p>A busy meeting point where journeys begin and the city finds its rhythm.</p>
-          <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Old_taxi_park_Kampala.jpg" target="_blank" rel="noopener noreferrer">Mutegekicliff</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p>
-          <a href="gallery.html">Explore the photo gallery</a>
-        </article>
-        <article class="story-card">
-          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Nakasero_market_built_in_1927_in_Kampala%2C_Uganda.jpg/960px-Nakasero_market_built_in_1927_in_Kampala%2C_Uganda.jpg" alt="Stalls and shoppers at Nakasero Market in Kampala" width="800" height="600" loading="lazy">
-          <h3>Nakasero Market</h3>
-          <p>Color, conversation, and commerce come together in one of Kampala’s historic markets.</p>
-          <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Nakasero_market_built_in_1927_in_Kampala,_Uganda.jpg" target="_blank" rel="noopener noreferrer">Jim Joel</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p>
-          <a href="gallery.html">Explore the photo gallery</a>
-        </article>
-        <article class="story-card">
-          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Kampala_Road%2C_Habitat%2C_Uganda.jpg/960px-Kampala_Road%2C_Habitat%2C_Uganda.jpg" alt="Buildings, vehicles, and pedestrians along Kampala Road" width="800" height="533" loading="lazy">
-          <h3>Kampala Road</h3>
-          <p>Everyday city life unfolds between the buildings, traffic, and people on the move.</p>
-          <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Kampala_Road,_Habitat,_Uganda.jpg" target="_blank" rel="noopener noreferrer">Chapelle musa</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p>
-          <a href="gallery.html">Explore the photo gallery</a>
-        </article>
-      </div>
+      <p class="status" id="featured-status" aria-live="polite">Loading Kampala photographs…</p>
+      <div class="story-grid" id="featured-grid"></div>
     </section>
 
     <section class="section container" aria-labelledby="story-invitation-heading">

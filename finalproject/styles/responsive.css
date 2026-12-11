@@ -5,5 +5,7 @@
 .story-card h3{margin:0 0 .6rem;font-family:var(--serif);font-size:1.45rem}
 .story-card img{width:100%;aspect-ratio:4/3;object-fit:cover;margin-bottom:1rem}
 .story-card .photo-credit{margin:.5rem 0;font-size:.8rem}
+.eyebrow{color:var(--ink)}
+.hero .eyebrow{color:var(--gold)}
 
 

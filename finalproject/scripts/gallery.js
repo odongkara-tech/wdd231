@@ -1,3 +1,5 @@
+import { fetchPhotographs } from "./photo-data.js";
+
 const grid = document.querySelector("#gallery-grid");
 const status = document.querySelector("#gallery-status");
 const dialog = document.querySelector("#photo-dialog");
@@ -134,12 +136,7 @@ function renderGallery() {
 
 async function loadGallery() {
   try {
-    const response = await fetch("data/photographs.json");
-    if (!response.ok) throw new Error(`Photo data failed with status ${response.status}`);
-    photographs = await response.json();
-    if (!Array.isArray(photographs) || photographs.length < 15) {
-      throw new TypeError("The photo collection must contain at least 15 photographs.");
-    }
+    photographs = await fetchPhotographs();
     renderGallery();
   } catch (error) {
     console.error("Unable to load the photo gallery.", error);
